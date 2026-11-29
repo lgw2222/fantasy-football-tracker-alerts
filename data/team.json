@@ -6,8 +6,8 @@
   "record": "9-2-0"
  },
  "matchup": {
-  "me": 28.5,
-  "opp": 78.5,
+  "me": 65.4,
+  "opp": 88.5,
   "meName": "Knee-ver Over the Hill",
   "oppName": "Brown Kids are in the Fields"
  },
@@ -18,18 +18,8 @@
    "team": "CIN",
    "pos": "QB",
    "espnId": 3915511,
-   "pts": 19.9,
-   "proj": 24.1,
-   "injury": "ACTIVE"
-  },
-  {
-   "slot": "RB",
-   "name": "Omarion Hampton",
-   "team": "LAC",
-   "pos": "RB",
-   "espnId": 4685382,
-   "pts": 10.3,
-   "proj": 13.98,
+   "pts": 11.6,
+   "proj": 21.76,
    "injury": "ACTIVE"
   },
   {
@@ -43,13 +33,23 @@
    "injury": "ACTIVE"
   },
   {
+   "slot": "RB",
+   "name": "Chris Rodriguez Jr.",
+   "team": "JAX",
+   "pos": "RB",
+   "espnId": 4362619,
+   "pts": 12.9,
+   "proj": 15.61,
+   "injury": "ACTIVE"
+  },
+  {
    "slot": "WR",
    "name": "Jaxon Smith-Njigba",
    "team": "SEA",
    "pos": "WR",
    "espnId": 4430878,
    "pts": 0.0,
-   "proj": 21.6,
+   "proj": 21.1,
    "injury": "ACTIVE"
   },
   {
@@ -58,8 +58,8 @@
    "team": "NYG",
    "pos": "WR",
    "espnId": 4595348,
-   "pts": 18.5,
-   "proj": 16.48,
+   "pts": 8.4,
+   "proj": 16.46,
    "injury": "ACTIVE"
   },
   {
@@ -79,7 +79,7 @@
    "pos": "WR",
    "espnId": 16737,
    "pts": 22.9,
-   "proj": 13.54,
+   "proj": 13.24,
    "injury": "QUESTIONABLE"
   },
   {
@@ -89,7 +89,7 @@
    "pos": "D/ST",
    "espnId": -16005,
    "pts": 0.0,
-   "proj": 6.53,
+   "proj": 6.6,
    "injury": "ACTIVE"
   },
   {
@@ -98,8 +98,18 @@
    "team": "NYJ",
    "pos": "K",
    "espnId": 3124679,
-   "pts": 11.0,
+   "pts": 4.0,
    "proj": 10.19,
+   "injury": "ACTIVE"
+  },
+  {
+   "slot": "Bench",
+   "name": "Omarion Hampton",
+   "team": "LAC",
+   "pos": "RB",
+   "espnId": 4685382,
+   "pts": 10.3,
+   "proj": 13.98,
    "injury": "ACTIVE"
   },
   {
@@ -108,7 +118,7 @@
    "team": "JAX",
    "pos": "RB",
    "espnId": 4882093,
-   "pts": 8.3,
+   "pts": 0.0,
    "proj": 0.0,
    "injury": "OUT"
   },
@@ -119,7 +129,7 @@
    "pos": "RB",
    "espnId": 4426385,
    "pts": 0.0,
-   "proj": 11.67,
+   "proj": 11.56,
    "injury": "ACTIVE"
   },
   {
@@ -128,7 +138,7 @@
    "team": "NYJ",
    "pos": "WR",
    "espnId": 4597500,
-   "pts": 5.0,
+   "pts": 1.7,
    "proj": 10.92,
    "injury": "ACTIVE"
   },
@@ -140,16 +150,6 @@
    "espnId": -16012,
    "pts": 11.0,
    "proj": 5.11,
-   "injury": "ACTIVE"
-  },
-  {
-   "slot": "Bench",
-   "name": "Audric Estime",
-   "team": "NO",
-   "pos": "RB",
-   "espnId": 4569682,
-   "pts": 0.0,
-   "proj": 0.0,
    "injury": "ACTIVE"
   },
   {
@@ -179,7 +179,7 @@
    "pos": "RB",
    "espnId": 4678008,
    "pts": 0.0,
-   "proj": 4.23,
+   "proj": 0.0,
    "injury": "INJURY_RESERVE"
   },
   {
@@ -193,5 +193,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-11-29T02:16:22+00:00"
+ "updated": "2026-11-29T18:48:27+00:00"
 }
