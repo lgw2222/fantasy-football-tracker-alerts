@@ -6,8 +6,8 @@
   "record": "9-2-0"
  },
  "matchup": {
-  "me": 124.2,
-  "opp": 89.5,
+  "me": 133.2,
+  "opp": 102.5,
   "meName": "Knee-ver Over the Hill",
   "oppName": "Brown Kids are in the Fields"
  },
@@ -88,7 +88,7 @@
    "team": "CLE",
    "pos": "D/ST",
    "espnId": -16005,
-   "pts": 0.0,
+   "pts": 9.0,
    "proj": 6.48,
    "injury": "ACTIVE"
   },
@@ -193,5 +193,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-11-30T00:51:54+00:00"
+ "updated": "2026-11-30T09:07:15+00:00"
 }
