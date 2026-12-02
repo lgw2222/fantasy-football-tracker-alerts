@@ -19,7 +19,17 @@
    "pos": "QB",
    "espnId": 3915511,
    "pts": 18.5,
-   "proj": 19.53,
+   "proj": 19.5,
+   "injury": "QUESTIONABLE"
+  },
+  {
+   "slot": "RB",
+   "name": "Bhayshul Tuten",
+   "team": "JAX",
+   "pos": "RB",
+   "espnId": 4882093,
+   "pts": 0.0,
+   "proj": 16.66,
    "injury": "QUESTIONABLE"
   },
   {
@@ -29,27 +39,7 @@
    "pos": "RB",
    "espnId": 4429096,
    "pts": 28.5,
-   "proj": 15.37,
-   "injury": "ACTIVE"
-  },
-  {
-   "slot": "RB",
-   "name": "Chris Rodriguez Jr.",
-   "team": "JAX",
-   "pos": "RB",
-   "espnId": 4362619,
-   "pts": 21.8,
-   "proj": 6.13,
-   "injury": "ACTIVE"
-  },
-  {
-   "slot": "WR",
-   "name": "Jaxon Smith-Njigba",
-   "team": "SEA",
-   "pos": "WR",
-   "espnId": 4430878,
-   "pts": 26.8,
-   "proj": 24.82,
+   "proj": 15.33,
    "injury": "ACTIVE"
   },
   {
@@ -59,37 +49,47 @@
    "pos": "WR",
    "espnId": 4595348,
    "pts": 11.7,
-   "proj": 16.11,
+   "proj": 16.1,
    "injury": "ACTIVE"
   },
   {
-   "slot": "FLEX",
-   "name": "Tetairoa McMillan",
-   "team": "CAR",
-   "pos": "WR",
-   "espnId": 4685472,
-   "pts": 13.7,
-   "proj": 13.66,
-   "injury": "ACTIVE"
-  },
-  {
-   "slot": "FLEX",
+   "slot": "WR",
    "name": "Mike Evans",
    "team": "SF",
    "pos": "WR",
    "espnId": 16737,
    "pts": 5.9,
-   "proj": 14.53,
+   "proj": 14.52,
+   "injury": "ACTIVE"
+  },
+  {
+   "slot": "FLEX",
+   "name": "Jaxon Smith-Njigba",
+   "team": "SEA",
+   "pos": "WR",
+   "espnId": 4430878,
+   "pts": 26.8,
+   "proj": 24.8,
+   "injury": "ACTIVE"
+  },
+  {
+   "slot": "FLEX",
+   "name": "Zach Charbonnet",
+   "team": "SEA",
+   "pos": "RB",
+   "espnId": 4426385,
+   "pts": 10.0,
+   "proj": 15.84,
    "injury": "ACTIVE"
   },
   {
    "slot": "D/ST",
-   "name": "Browns",
-   "team": "CLE",
+   "name": "Chiefs",
+   "team": "KC",
    "pos": "D/ST",
-   "espnId": -16005,
-   "pts": 9.0,
-   "proj": 4.25,
+   "espnId": -16012,
+   "pts": 11.0,
+   "proj": 4.82,
    "injury": "ACTIVE"
   },
   {
@@ -109,27 +109,17 @@
    "pos": "RB",
    "espnId": 4685382,
    "pts": 19.9,
-   "proj": 11.6,
+   "proj": 13.36,
    "injury": "ACTIVE"
   },
   {
    "slot": "Bench",
-   "name": "Bhayshul Tuten",
-   "team": "JAX",
-   "pos": "RB",
-   "espnId": 4882093,
-   "pts": 0.0,
-   "proj": 16.71,
-   "injury": "OUT"
-  },
-  {
-   "slot": "Bench",
-   "name": "Zach Charbonnet",
-   "team": "SEA",
-   "pos": "RB",
-   "espnId": 4426385,
-   "pts": 10.0,
-   "proj": 15.88,
+   "name": "Tetairoa McMillan",
+   "team": "CAR",
+   "pos": "WR",
+   "espnId": 4685472,
+   "pts": 13.7,
+   "proj": 13.72,
    "injury": "ACTIVE"
   },
   {
@@ -144,18 +134,8 @@
   },
   {
    "slot": "Bench",
-   "name": "Chiefs",
-   "team": "KC",
-   "pos": "D/ST",
-   "espnId": -16012,
-   "pts": 11.0,
-   "proj": 4.82,
-   "injury": "ACTIVE"
-  },
-  {
-   "slot": "Bench",
    "name": "Jaydon Blue",
-   "team": "PHI",
+   "team": "",
    "pos": "RB",
    "espnId": 4685279,
    "pts": 0.0,
@@ -169,7 +149,27 @@
    "pos": "WR",
    "espnId": 4710855,
    "pts": 10.9,
-   "proj": 8.28,
+   "proj": 8.27,
+   "injury": "ACTIVE"
+  },
+  {
+   "slot": "Bench",
+   "name": "Browns",
+   "team": "CLE",
+   "pos": "D/ST",
+   "espnId": -16005,
+   "pts": 9.0,
+   "proj": 4.25,
+   "injury": "ACTIVE"
+  },
+  {
+   "slot": "Bench",
+   "name": "Chris Rodriguez Jr.",
+   "team": "JAX",
+   "pos": "RB",
+   "espnId": 4362619,
+   "pts": 21.8,
+   "proj": 6.11,
    "injury": "ACTIVE"
   },
   {
@@ -179,7 +179,7 @@
    "pos": "RB",
    "espnId": 4678008,
    "pts": 0.0,
-   "proj": 4.48,
+   "proj": 3.66,
    "injury": "INJURY_RESERVE"
   },
   {
@@ -193,5 +193,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-01T10:59:19+00:00"
+ "updated": "2026-12-02T08:29:53+00:00"
 }
