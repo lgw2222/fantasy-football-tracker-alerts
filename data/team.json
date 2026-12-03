@@ -29,7 +29,7 @@
    "pos": "RB",
    "espnId": 4882093,
    "pts": 0.0,
-   "proj": 16.66,
+   "proj": 0.0,
    "injury": "QUESTIONABLE"
   },
   {
@@ -50,7 +50,7 @@
    "espnId": 4595348,
    "pts": 11.7,
    "proj": 16.1,
-   "injury": "ACTIVE"
+   "injury": "QUESTIONABLE"
   },
   {
    "slot": "WR",
@@ -60,7 +60,7 @@
    "espnId": 16737,
    "pts": 5.9,
    "proj": 14.52,
-   "injury": "ACTIVE"
+   "injury": "QUESTIONABLE"
   },
   {
    "slot": "FLEX",
@@ -83,23 +83,13 @@
    "injury": "ACTIVE"
   },
   {
-   "slot": "D/ST",
-   "name": "Chiefs",
-   "team": "KC",
-   "pos": "D/ST",
-   "espnId": -16012,
-   "pts": 11.0,
-   "proj": 4.82,
-   "injury": "ACTIVE"
-  },
-  {
    "slot": "K",
-   "name": "Jason Sanders",
-   "team": "NYJ",
+   "name": "Drew Stevens",
+   "team": "WSH",
    "pos": "K",
-   "espnId": 3124679,
-   "pts": 11.0,
-   "proj": 0.0,
+   "espnId": 5081335,
+   "pts": 12.0,
+   "proj": 10.55,
    "injury": "ACTIVE"
   },
   {
@@ -134,11 +124,11 @@
   },
   {
    "slot": "Bench",
-   "name": "Jaydon Blue",
-   "team": "",
-   "pos": "RB",
-   "espnId": 4685279,
-   "pts": 0.0,
+   "name": "Jason Sanders",
+   "team": "NYJ",
+   "pos": "K",
+   "espnId": 3124679,
+   "pts": 11.0,
    "proj": 0.0,
    "injury": "ACTIVE"
   },
@@ -154,22 +144,22 @@
   },
   {
    "slot": "Bench",
-   "name": "Browns",
-   "team": "CLE",
-   "pos": "D/ST",
-   "espnId": -16005,
-   "pts": 9.0,
-   "proj": 4.25,
-   "injury": "ACTIVE"
-  },
-  {
-   "slot": "Bench",
    "name": "Chris Rodriguez Jr.",
    "team": "JAX",
    "pos": "RB",
    "espnId": 4362619,
    "pts": 21.8,
-   "proj": 6.11,
+   "proj": 12.63,
+   "injury": "ACTIVE"
+  },
+  {
+   "slot": "Bench",
+   "name": "Josh Cameron",
+   "team": "JAX",
+   "pos": "WR",
+   "espnId": 4879194,
+   "pts": 10.8,
+   "proj": 10.78,
    "injury": "ACTIVE"
   },
   {
@@ -180,7 +170,7 @@
    "espnId": 4678008,
    "pts": 0.0,
    "proj": 3.66,
-   "injury": "INJURY_RESERVE"
+   "injury": "ACTIVE"
   },
   {
    "slot": "IR",
@@ -193,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-02T08:29:53+00:00"
+ "updated": "2026-12-03T10:31:38+00:00"
 }
