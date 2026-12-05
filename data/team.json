@@ -19,7 +19,7 @@
    "pos": "QB",
    "espnId": 3915511,
    "pts": 18.5,
-   "proj": 19.5,
+   "proj": 18.49,
    "injury": "QUESTIONABLE"
   },
   {
@@ -89,7 +89,7 @@
    "pos": "K",
    "espnId": 5081335,
    "pts": 12.0,
-   "proj": 10.55,
+   "proj": 9.02,
    "injury": "ACTIVE"
   },
   {
@@ -183,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-04T22:52:04+00:00"
+ "updated": "2026-12-05T20:53:45+00:00"
 }
