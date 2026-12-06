@@ -69,7 +69,7 @@
    "pos": "WR",
    "espnId": 4430878,
    "pts": 26.8,
-   "proj": 24.8,
+   "proj": 24.87,
    "injury": "ACTIVE"
   },
   {
@@ -79,7 +79,7 @@
    "pos": "RB",
    "espnId": 4426385,
    "pts": 10.0,
-   "proj": 15.84,
+   "proj": 16.09,
    "injury": "ACTIVE"
   },
   {
@@ -149,7 +149,7 @@
    "pos": "RB",
    "espnId": 4362619,
    "pts": 21.8,
-   "proj": 12.64,
+   "proj": 12.55,
    "injury": "ACTIVE"
   },
   {
@@ -159,7 +159,7 @@
    "pos": "WR",
    "espnId": 4879194,
    "pts": 10.8,
-   "proj": 10.69,
+   "proj": 10.18,
    "injury": "ACTIVE"
   },
   {
@@ -183,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-05T20:53:45+00:00"
+ "updated": "2026-12-06T01:56:03+00:00"
 }
