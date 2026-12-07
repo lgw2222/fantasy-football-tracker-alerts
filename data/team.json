@@ -6,8 +6,8 @@
   "record": "10-2-0"
  },
  "matchup": {
-  "me": 15.7,
-  "opp": 28.2,
+  "me": 58.3,
+  "opp": 111.2,
   "meName": "Knee-ver Over the Hill",
   "oppName": "Dillon's Daring Team"
  },
@@ -18,7 +18,7 @@
    "team": "CIN",
    "pos": "QB",
    "espnId": 3915511,
-   "pts": 2.0,
+   "pts": 10.0,
    "proj": 18.49,
    "injury": "ACTIVE"
   },
@@ -48,7 +48,7 @@
    "team": "NYG",
    "pos": "WR",
    "espnId": 4595348,
-   "pts": 0.0,
+   "pts": 4.7,
    "proj": 15.5,
    "injury": "ACTIVE"
   },
@@ -58,7 +58,7 @@
    "team": "SF",
    "pos": "WR",
    "espnId": 16737,
-   "pts": 0.0,
+   "pts": 9.4,
    "proj": 14.77,
    "injury": "ACTIVE"
   },
@@ -78,7 +78,7 @@
    "team": "JAX",
    "pos": "RB",
    "espnId": 4362619,
-   "pts": 0.7,
+   "pts": 3.2,
    "proj": 12.56,
    "injury": "ACTIVE"
   },
@@ -88,7 +88,7 @@
    "team": "ARI",
    "pos": "D/ST",
    "espnId": -16022,
-   "pts": 7.0,
+   "pts": 8.0,
    "proj": 6.36,
    "injury": "ACTIVE"
   },
@@ -98,7 +98,7 @@
    "team": "WSH",
    "pos": "K",
    "espnId": 5081335,
-   "pts": 0.0,
+   "pts": 10.0,
    "proj": 9.02,
    "injury": "ACTIVE"
   },
@@ -108,7 +108,7 @@
    "team": "LAC",
    "pos": "RB",
    "espnId": 4685382,
-   "pts": 0.0,
+   "pts": 4.9,
    "proj": 14.15,
    "injury": "ACTIVE"
   },
@@ -118,7 +118,7 @@
    "team": "CAR",
    "pos": "WR",
    "espnId": 4685472,
-   "pts": 13.7,
+   "pts": 22.4,
    "proj": 13.72,
    "injury": "ACTIVE"
   },
@@ -128,7 +128,7 @@
    "team": "CAR",
    "pos": "RB",
    "espnId": 4678008,
-   "pts": 0.0,
+   "pts": 2.8,
    "proj": 3.66,
    "injury": "ACTIVE"
   },
@@ -168,7 +168,7 @@
    "team": "JAX",
    "pos": "WR",
    "espnId": 4879194,
-   "pts": 0.0,
+   "pts": 3.5,
    "proj": 10.18,
    "injury": "ACTIVE"
   },
@@ -193,5 +193,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-06T18:13:02+00:00"
+ "updated": "2026-12-07T00:11:40+00:00"
 }
