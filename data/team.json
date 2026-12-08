@@ -6,8 +6,8 @@
   "record": "10-2-0"
  },
  "matchup": {
-  "me": 58.3,
-  "opp": 116.6,
+  "me": 88.0,
+  "opp": 122.4,
   "meName": "Knee-ver Over the Hill",
   "oppName": "Dillon's Daring Team"
  },
@@ -38,7 +38,7 @@
    "team": "SEA",
    "pos": "RB",
    "espnId": 4426385,
-   "pts": 10.0,
+   "pts": 26.5,
    "proj": 16.09,
    "injury": "ACTIVE"
   },
@@ -68,7 +68,7 @@
    "team": "SEA",
    "pos": "WR",
    "espnId": 4430878,
-   "pts": 26.8,
+   "pts": 5.2,
    "proj": 24.87,
    "injury": "ACTIVE"
   },
@@ -88,7 +88,7 @@
    "team": "ARI",
    "pos": "D/ST",
    "espnId": -16022,
-   "pts": 8.0,
+   "pts": 6.0,
    "proj": 6.36,
    "injury": "ACTIVE"
   },
@@ -193,5 +193,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-07T21:21:43+00:00"
+ "updated": "2026-12-08T07:09:20+00:00"
 }
