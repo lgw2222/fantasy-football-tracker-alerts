@@ -24,6 +24,16 @@
   },
   {
    "slot": "RB",
+   "name": "Omarion Hampton",
+   "team": "LAC",
+   "pos": "RB",
+   "espnId": 4685382,
+   "pts": 4.9,
+   "proj": 15.88,
+   "injury": "ACTIVE"
+  },
+  {
+   "slot": "RB",
    "name": "Blake Corum",
    "team": "LAR",
    "pos": "RB",
@@ -33,27 +43,27 @@
    "injury": "ACTIVE"
   },
   {
-   "slot": "RB",
-   "name": "Zach Charbonnet",
+   "slot": "WR",
+   "name": "Jaxon Smith-Njigba",
    "team": "SEA",
-   "pos": "RB",
-   "espnId": 4426385,
-   "pts": 26.5,
-   "proj": 17.49,
-   "injury": "ACTIVE"
-  },
-  {
-   "slot": "WR",
-   "name": "Malik Nabers",
-   "team": "NYG",
    "pos": "WR",
-   "espnId": 4595348,
-   "pts": 4.7,
-   "proj": 13.8,
+   "espnId": 4430878,
+   "pts": 5.2,
+   "proj": 19.81,
    "injury": "ACTIVE"
   },
   {
    "slot": "WR",
+   "name": "Tetairoa McMillan",
+   "team": "CAR",
+   "pos": "WR",
+   "espnId": 4685472,
+   "pts": 22.4,
+   "proj": 14.77,
+   "injury": "ACTIVE"
+  },
+  {
+   "slot": "FLEX",
    "name": "Mike Evans",
    "team": "SF",
    "pos": "WR",
@@ -64,22 +74,12 @@
   },
   {
    "slot": "FLEX",
-   "name": "Jaxon Smith-Njigba",
+   "name": "Zach Charbonnet",
    "team": "SEA",
-   "pos": "WR",
-   "espnId": 4430878,
-   "pts": 5.2,
-   "proj": 19.81,
-   "injury": "ACTIVE"
-  },
-  {
-   "slot": "FLEX",
-   "name": "Chris Rodriguez Jr.",
-   "team": "JAX",
    "pos": "RB",
-   "espnId": 4362619,
-   "pts": 3.2,
-   "proj": 4.26,
+   "espnId": 4426385,
+   "pts": 26.5,
+   "proj": 17.49,
    "injury": "ACTIVE"
   },
   {
@@ -94,32 +94,22 @@
   },
   {
    "slot": "K",
-   "name": "Drew Stevens",
-   "team": "WSH",
+   "name": "Jason Sanders",
+   "team": "NYJ",
    "pos": "K",
-   "espnId": 5081335,
-   "pts": 10.0,
-   "proj": 9.8,
+   "espnId": 3124679,
+   "pts": 0.0,
+   "proj": 10.7,
    "injury": "ACTIVE"
   },
   {
    "slot": "Bench",
-   "name": "Omarion Hampton",
-   "team": "LAC",
-   "pos": "RB",
-   "espnId": 4685382,
-   "pts": 4.9,
-   "proj": 15.88,
-   "injury": "ACTIVE"
-  },
-  {
-   "slot": "Bench",
-   "name": "Tetairoa McMillan",
-   "team": "CAR",
+   "name": "Malik Nabers",
+   "team": "NYG",
    "pos": "WR",
-   "espnId": 4685472,
-   "pts": 22.4,
-   "proj": 14.77,
+   "espnId": 4595348,
+   "pts": 4.7,
+   "proj": 13.8,
    "injury": "ACTIVE"
   },
   {
@@ -144,16 +134,6 @@
   },
   {
    "slot": "Bench",
-   "name": "Jason Sanders",
-   "team": "NYJ",
-   "pos": "K",
-   "espnId": 3124679,
-   "pts": 0.0,
-   "proj": 10.7,
-   "injury": "ACTIVE"
-  },
-  {
-   "slot": "Bench",
    "name": "Konata Mumpfield",
    "team": "LAR",
    "pos": "WR",
@@ -164,12 +144,32 @@
   },
   {
    "slot": "Bench",
+   "name": "Chris Rodriguez Jr.",
+   "team": "JAX",
+   "pos": "RB",
+   "espnId": 4362619,
+   "pts": 3.2,
+   "proj": 4.26,
+   "injury": "ACTIVE"
+  },
+  {
+   "slot": "Bench",
    "name": "Josh Cameron",
    "team": "JAX",
    "pos": "WR",
    "espnId": 4879194,
    "pts": 3.5,
    "proj": 5.39,
+   "injury": "ACTIVE"
+  },
+  {
+   "slot": "Bench",
+   "name": "Drew Stevens",
+   "team": "WSH",
+   "pos": "K",
+   "espnId": 5081335,
+   "pts": 10.0,
+   "proj": 9.8,
    "injury": "ACTIVE"
   },
   {
@@ -193,5 +193,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-08T19:28:24+00:00"
+ "updated": "2026-12-09T17:54:41+00:00"
 }
