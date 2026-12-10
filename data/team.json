@@ -20,7 +20,7 @@
    "espnId": 3915511,
    "pts": 10.0,
    "proj": 17.98,
-   "injury": "ACTIVE"
+   "injury": "QUESTIONABLE"
   },
   {
    "slot": "RB",
@@ -70,7 +70,7 @@
    "espnId": 16737,
    "pts": 9.4,
    "proj": 14.42,
-   "injury": "ACTIVE"
+   "injury": "QUESTIONABLE"
   },
   {
    "slot": "FLEX",
@@ -84,12 +84,12 @@
   },
   {
    "slot": "D/ST",
-   "name": "Cardinals",
-   "team": "ARI",
+   "name": "Browns",
+   "team": "CLE",
    "pos": "D/ST",
-   "espnId": -16022,
-   "pts": 6.0,
-   "proj": 0.0,
+   "espnId": -16005,
+   "pts": 11.0,
+   "proj": 7.14,
    "injury": "ACTIVE"
   },
   {
@@ -110,7 +110,17 @@
    "espnId": 4595348,
    "pts": 4.7,
    "proj": 13.8,
-   "injury": "ACTIVE"
+   "injury": "QUESTIONABLE"
+  },
+  {
+   "slot": "Bench",
+   "name": "Bhayshul Tuten",
+   "team": "JAX",
+   "pos": "RB",
+   "espnId": 4882093,
+   "pts": 0.0,
+   "proj": 13.41,
+   "injury": "QUESTIONABLE"
   },
   {
    "slot": "Bench",
@@ -154,33 +164,13 @@
   },
   {
    "slot": "Bench",
-   "name": "Josh Cameron",
-   "team": "JAX",
+   "name": "Harrison Wallace III",
+   "team": "ARI",
    "pos": "WR",
-   "espnId": 4879194,
-   "pts": 3.5,
-   "proj": 5.39,
+   "espnId": 4699354,
+   "pts": 21.4,
+   "proj": 0.0,
    "injury": "ACTIVE"
-  },
-  {
-   "slot": "Bench",
-   "name": "Drew Stevens",
-   "team": "WSH",
-   "pos": "K",
-   "espnId": 5081335,
-   "pts": 10.0,
-   "proj": 9.8,
-   "injury": "ACTIVE"
-  },
-  {
-   "slot": "IR",
-   "name": "Bhayshul Tuten",
-   "team": "JAX",
-   "pos": "RB",
-   "espnId": 4882093,
-   "pts": 0.0,
-   "proj": 13.41,
-   "injury": "QUESTIONABLE"
   },
   {
    "slot": "IR",
@@ -193,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-09T17:54:41+00:00"
+ "updated": "2026-12-10T07:10:52+00:00"
 }
