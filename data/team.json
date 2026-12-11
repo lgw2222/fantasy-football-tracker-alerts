@@ -20,7 +20,7 @@
    "espnId": 3915511,
    "pts": 10.0,
    "proj": 17.98,
-   "injury": "QUESTIONABLE"
+   "injury": "ACTIVE"
   },
   {
    "slot": "RB",
@@ -79,7 +79,7 @@
    "pos": "RB",
    "espnId": 4426385,
    "pts": 26.5,
-   "proj": 17.49,
+   "proj": 17.48,
    "injury": "ACTIVE"
   },
   {
@@ -119,18 +119,8 @@
    "pos": "RB",
    "espnId": 4882093,
    "pts": 0.0,
-   "proj": 13.41,
+   "proj": 0.0,
    "injury": "QUESTIONABLE"
-  },
-  {
-   "slot": "Bench",
-   "name": "Jonathon Brooks",
-   "team": "CAR",
-   "pos": "RB",
-   "espnId": 4678008,
-   "pts": 2.8,
-   "proj": 5.35,
-   "injury": "ACTIVE"
   },
   {
    "slot": "Bench",
@@ -159,7 +149,7 @@
    "pos": "RB",
    "espnId": 4362619,
    "pts": 3.2,
-   "proj": 4.26,
+   "proj": 7.93,
    "injury": "ACTIVE"
   },
   {
@@ -173,6 +163,16 @@
    "injury": "ACTIVE"
   },
   {
+   "slot": "Bench",
+   "name": "Sione Vaki",
+   "team": "DET",
+   "pos": "RB",
+   "espnId": 4912274,
+   "pts": 6.4,
+   "proj": 6.09,
+   "injury": "ACTIVE"
+  },
+  {
    "slot": "IR",
    "name": "Alec Pierce",
    "team": "IND",
@@ -183,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-10T07:10:52+00:00"
+ "updated": "2026-12-11T00:01:49+00:00"
 }
