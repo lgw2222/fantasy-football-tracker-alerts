@@ -134,22 +134,12 @@
   },
   {
    "slot": "Bench",
-   "name": "Konata Mumpfield",
-   "team": "LAR",
-   "pos": "WR",
-   "espnId": 4710855,
-   "pts": 6.3,
-   "proj": 9.19,
-   "injury": "ACTIVE"
-  },
-  {
-   "slot": "Bench",
    "name": "Chris Rodriguez Jr.",
    "team": "JAX",
    "pos": "RB",
    "espnId": 4362619,
    "pts": 3.2,
-   "proj": 6.55,
+   "proj": 6.46,
    "injury": "ACTIVE"
   },
   {
@@ -173,6 +163,16 @@
    "injury": "ACTIVE"
   },
   {
+   "slot": "Bench",
+   "name": "Jaylen Wright",
+   "team": "MIA",
+   "pos": "RB",
+   "espnId": 4682745,
+   "pts": 2.4,
+   "proj": 11.86,
+   "injury": "ACTIVE"
+  },
+  {
    "slot": "IR",
    "name": "Alec Pierce",
    "team": "IND",
@@ -183,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-12T07:11:43+00:00"
+ "updated": "2026-12-12T23:02:39+00:00"
 }
