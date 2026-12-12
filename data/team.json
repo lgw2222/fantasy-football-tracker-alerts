@@ -109,8 +109,8 @@
    "pos": "WR",
    "espnId": 4595348,
    "pts": 4.7,
-   "proj": 13.8,
-   "injury": "QUESTIONABLE"
+   "proj": 13.81,
+   "injury": "ACTIVE"
   },
   {
    "slot": "Bench",
@@ -149,7 +149,7 @@
    "pos": "RB",
    "espnId": 4362619,
    "pts": 3.2,
-   "proj": 7.93,
+   "proj": 6.55,
    "injury": "ACTIVE"
   },
   {
@@ -183,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-11T00:01:49+00:00"
+ "updated": "2026-12-12T07:11:43+00:00"
 }
