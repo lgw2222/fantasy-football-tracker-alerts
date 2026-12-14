@@ -6,8 +6,8 @@
   "record": "10-3-0"
  },
  "matchup": {
-  "me": 0,
-  "opp": 0,
+  "me": 148.5,
+  "opp": 64.4,
   "meName": "Knee-ver Over the Hill",
   "oppName": "Thor: God of IR"
  },
@@ -18,7 +18,7 @@
    "team": "CIN",
    "pos": "QB",
    "espnId": 3915511,
-   "pts": 10.0,
+   "pts": 14.0,
    "proj": 17.98,
    "injury": "ACTIVE"
   },
@@ -28,19 +28,19 @@
    "team": "LAC",
    "pos": "RB",
    "espnId": 4685382,
-   "pts": 4.9,
-   "proj": 15.88,
+   "pts": 12.9,
+   "proj": 15.9,
    "injury": "ACTIVE"
   },
   {
    "slot": "RB",
-   "name": "Blake Corum",
-   "team": "LAR",
+   "name": "Sione Vaki",
+   "team": "DET",
    "pos": "RB",
-   "espnId": 4429096,
-   "pts": 13.0,
-   "proj": 17.2,
-   "injury": "ACTIVE"
+   "espnId": 4912274,
+   "pts": 6.4,
+   "proj": 16.78,
+   "injury": "QUESTIONABLE"
   },
   {
    "slot": "WR",
@@ -48,7 +48,7 @@
    "team": "SEA",
    "pos": "WR",
    "espnId": 4430878,
-   "pts": 5.2,
+   "pts": 42.1,
    "proj": 19.81,
    "injury": "ACTIVE"
   },
@@ -58,19 +58,19 @@
    "team": "CAR",
    "pos": "WR",
    "espnId": 4685472,
-   "pts": 22.4,
-   "proj": 14.77,
+   "pts": 18.1,
+   "proj": 14.89,
    "injury": "ACTIVE"
   },
   {
    "slot": "FLEX",
-   "name": "Mike Evans",
-   "team": "SF",
-   "pos": "WR",
-   "espnId": 16737,
-   "pts": 9.4,
-   "proj": 14.42,
-   "injury": "QUESTIONABLE"
+   "name": "Blake Corum",
+   "team": "LAR",
+   "pos": "RB",
+   "espnId": 4429096,
+   "pts": 12.1,
+   "proj": 17.2,
+   "injury": "ACTIVE"
   },
   {
    "slot": "FLEX",
@@ -78,7 +78,7 @@
    "team": "SEA",
    "pos": "RB",
    "espnId": 4426385,
-   "pts": 26.5,
+   "pts": 16.9,
    "proj": 17.48,
    "injury": "ACTIVE"
   },
@@ -88,7 +88,7 @@
    "team": "CLE",
    "pos": "D/ST",
    "espnId": -16005,
-   "pts": 11.0,
+   "pts": 8.0,
    "proj": 7.14,
    "injury": "ACTIVE"
   },
@@ -98,7 +98,7 @@
    "team": "NYJ",
    "pos": "K",
    "espnId": 3124679,
-   "pts": 0.0,
+   "pts": 18.0,
    "proj": 10.7,
    "injury": "ACTIVE"
   },
@@ -108,7 +108,7 @@
    "team": "NYG",
    "pos": "WR",
    "espnId": 4595348,
-   "pts": 4.7,
+   "pts": 13.6,
    "proj": 13.81,
    "injury": "ACTIVE"
   },
@@ -119,8 +119,18 @@
    "pos": "RB",
    "espnId": 4882093,
    "pts": 0.0,
-   "proj": 0.0,
+   "proj": 12.32,
    "injury": "QUESTIONABLE"
+  },
+  {
+   "slot": "Bench",
+   "name": "Mike Evans",
+   "team": "SF",
+   "pos": "WR",
+   "espnId": 16737,
+   "pts": 2.8,
+   "proj": 14.42,
+   "injury": "ACTIVE"
   },
   {
    "slot": "Bench",
@@ -128,7 +138,7 @@
    "team": "NYJ",
    "pos": "WR",
    "espnId": 4597500,
-   "pts": 0.0,
+   "pts": 7.1,
    "proj": 9.78,
    "injury": "ACTIVE"
   },
@@ -139,7 +149,7 @@
    "pos": "RB",
    "espnId": 4362619,
    "pts": 3.2,
-   "proj": 6.46,
+   "proj": 0.0,
    "injury": "ACTIVE"
   },
   {
@@ -154,21 +164,11 @@
   },
   {
    "slot": "Bench",
-   "name": "Sione Vaki",
-   "team": "DET",
-   "pos": "RB",
-   "espnId": 4912274,
-   "pts": 6.4,
-   "proj": 6.09,
-   "injury": "ACTIVE"
-  },
-  {
-   "slot": "Bench",
    "name": "Jaylen Wright",
    "team": "MIA",
    "pos": "RB",
    "espnId": 4682745,
-   "pts": 2.4,
+   "pts": 14.7,
    "proj": 11.86,
    "injury": "ACTIVE"
   },
@@ -183,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-12T23:02:39+00:00"
+ "updated": "2026-12-14T01:31:09+00:00"
 }
