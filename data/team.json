@@ -6,8 +6,8 @@
   "record": "11-3-0"
  },
  "matchup": {
-  "me": 0,
-  "opp": 0,
+  "me": 8.3,
+  "opp": 14.0,
   "meName": "Knee-ver Over the Hill",
   "oppName": "Free the  Tight Ends (PA KING)"
  },
@@ -58,7 +58,7 @@
    "team": "SF",
    "pos": "WR",
    "espnId": 16737,
-   "pts": 2.8,
+   "pts": 8.3,
    "proj": 14.39,
    "injury": "ACTIVE"
   },
@@ -108,7 +108,7 @@
    "team": "LAC",
    "pos": "RB",
    "espnId": 4685382,
-   "pts": 12.9,
+   "pts": 2.1,
    "proj": 11.61,
    "injury": "ACTIVE"
   },
@@ -183,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-17T23:52:10+00:00"
+ "updated": "2026-12-18T02:47:17+00:00"
 }
