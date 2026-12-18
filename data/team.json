@@ -30,7 +30,7 @@
    "espnId": 4882093,
    "pts": 13.9,
    "proj": 14.7,
-   "injury": "QUESTIONABLE"
+   "injury": "ACTIVE"
   },
   {
    "slot": "RB",
@@ -160,7 +160,7 @@
    "espnId": 4912274,
    "pts": 6.4,
    "proj": 0.0,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   {
    "slot": "Bench",
@@ -183,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-18T19:52:51+00:00"
+ "updated": "2026-12-18T23:10:29+00:00"
 }
