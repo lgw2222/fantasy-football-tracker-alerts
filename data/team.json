@@ -6,8 +6,8 @@
   "record": "11-3-0"
  },
  "matchup": {
-  "me": 23.2,
-  "opp": 22.5,
+  "me": 40.8,
+  "opp": 27.9,
   "meName": "Knee-ver Over the Hill",
   "oppName": "Free the  Tight Ends (PA KING)"
  },
@@ -38,9 +38,9 @@
    "team": "SEA",
    "pos": "RB",
    "espnId": 4426385,
-   "pts": 3.1,
+   "pts": 7.7,
    "proj": 19.77,
-   "injury": "ACTIVE"
+   "injury": "QUESTIONABLE"
   },
   {
    "slot": "WR",
@@ -48,7 +48,7 @@
    "team": "SEA",
    "pos": "WR",
    "espnId": 4430878,
-   "pts": 4.5,
+   "pts": 17.5,
    "proj": 21.07,
    "injury": "ACTIVE"
   },
@@ -149,7 +149,7 @@
    "pos": "WR",
    "espnId": 4699354,
    "pts": 0.0,
-   "proj": 9.31,
+   "proj": 9.28,
    "injury": "ACTIVE"
   },
   {
@@ -183,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-19T23:25:34+00:00"
+ "updated": "2026-12-20T02:02:42+00:00"
 }
