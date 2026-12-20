@@ -6,8 +6,8 @@
   "record": "11-3-0"
  },
  "matchup": {
-  "me": 40.8,
-  "opp": 39.0,
+  "me": 107.5,
+  "opp": 77.0,
   "meName": "Knee-ver Over the Hill",
   "oppName": "Free the  Tight Ends (PA KING)"
  },
@@ -18,7 +18,7 @@
    "team": "CIN",
    "pos": "QB",
    "espnId": 3915511,
-   "pts": 14.0,
+   "pts": 15.9,
    "proj": 21.67,
    "injury": "ACTIVE"
   },
@@ -28,8 +28,8 @@
    "team": "JAX",
    "pos": "RB",
    "espnId": 4882093,
-   "pts": 13.9,
-   "proj": 14.7,
+   "pts": 11.7,
+   "proj": 14.71,
    "injury": "ACTIVE"
   },
   {
@@ -68,7 +68,7 @@
    "team": "CAR",
    "pos": "WR",
    "espnId": 4685472,
-   "pts": 18.1,
+   "pts": 34.1,
    "proj": 14.74,
    "injury": "ACTIVE"
   },
@@ -88,7 +88,7 @@
    "team": "CLE",
    "pos": "D/ST",
    "espnId": -16005,
-   "pts": 8.0,
+   "pts": 5.0,
    "proj": 7.35,
    "injury": "ACTIVE"
   },
@@ -118,7 +118,7 @@
    "team": "NYG",
    "pos": "WR",
    "espnId": 4595348,
-   "pts": 13.6,
+   "pts": 21.4,
    "proj": 13.67,
    "injury": "ACTIVE"
   },
@@ -138,7 +138,7 @@
    "team": "JAX",
    "pos": "RB",
    "espnId": 4362619,
-   "pts": 0.0,
+   "pts": 1.5,
    "proj": 0.0,
    "injury": "ACTIVE"
   },
@@ -168,7 +168,7 @@
    "team": "MIA",
    "pos": "RB",
    "espnId": 4682745,
-   "pts": 14.7,
+   "pts": 3.6,
    "proj": 8.11,
    "injury": "ACTIVE"
   },
@@ -183,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-20T13:50:45+00:00"
+ "updated": "2026-12-20T21:00:09+00:00"
 }
