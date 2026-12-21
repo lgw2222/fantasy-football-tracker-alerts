@@ -170,7 +170,7 @@
    "espnId": 4682745,
    "pts": 3.6,
    "proj": 8.11,
-   "injury": "ACTIVE"
+   "injury": "QUESTIONABLE"
   },
   {
    "slot": "IR",
@@ -183,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-21T05:39:48+00:00"
+ "updated": "2026-12-21T21:47:00+00:00"
 }
