@@ -49,7 +49,7 @@
    "pos": "WR",
    "espnId": 4430878,
    "pts": 17.5,
-   "proj": 20.0,
+   "proj": 20.01,
    "injury": "ACTIVE"
   },
   {
@@ -59,7 +59,7 @@
    "pos": "WR",
    "espnId": 16737,
    "pts": 15.6,
-   "proj": 12.34,
+   "proj": 12.41,
    "injury": "QUESTIONABLE"
   },
   {
@@ -129,7 +129,7 @@
    "pos": "WR",
    "espnId": 4597500,
    "pts": 6.9,
-   "proj": 8.54,
+   "proj": 8.45,
    "injury": "ACTIVE"
   },
   {
@@ -149,7 +149,7 @@
    "pos": "WR",
    "espnId": 4699354,
    "pts": 19.4,
-   "proj": 10.21,
+   "proj": 10.18,
    "injury": "ACTIVE"
   },
   {
@@ -160,7 +160,7 @@
    "espnId": 4912274,
    "pts": 0.0,
    "proj": 2.52,
-   "injury": "OUT"
+   "injury": "ACTIVE"
   },
   {
    "slot": "Bench",
@@ -183,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-22T09:37:32+00:00"
+ "updated": "2026-12-22T17:11:24+00:00"
 }
