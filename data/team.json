@@ -19,8 +19,8 @@
    "pos": "QB",
    "espnId": 3915511,
    "pts": 15.9,
-   "proj": 19.46,
-   "injury": "ACTIVE"
+   "proj": 19.2,
+   "injury": "QUESTIONABLE"
   },
   {
    "slot": "RB",
@@ -183,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-22T17:11:24+00:00"
+ "updated": "2026-12-22T21:55:06+00:00"
 }
