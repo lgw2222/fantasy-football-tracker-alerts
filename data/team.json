@@ -24,12 +24,12 @@
   },
   {
    "slot": "RB",
-   "name": "Bhayshul Tuten",
-   "team": "JAX",
+   "name": "Blake Corum",
+   "team": "LAR",
    "pos": "RB",
-   "espnId": 4882093,
-   "pts": 13.9,
-   "proj": 18.24,
+   "espnId": 4429096,
+   "pts": 23.4,
+   "proj": 15.87,
    "injury": "ACTIVE"
   },
   {
@@ -54,13 +54,13 @@
   },
   {
    "slot": "WR",
-   "name": "Mike Evans",
-   "team": "SF",
+   "name": "Malik Nabers",
+   "team": "NYG",
    "pos": "WR",
-   "espnId": 16737,
-   "pts": 15.6,
-   "proj": 12.41,
-   "injury": "QUESTIONABLE"
+   "espnId": 4595348,
+   "pts": 21.4,
+   "proj": 15.01,
+   "injury": "ACTIVE"
   },
   {
    "slot": "FLEX",
@@ -74,12 +74,12 @@
   },
   {
    "slot": "FLEX",
-   "name": "Blake Corum",
-   "team": "LAR",
+   "name": "Bhayshul Tuten",
+   "team": "JAX",
    "pos": "RB",
-   "espnId": 4429096,
-   "pts": 23.4,
-   "proj": 15.87,
+   "espnId": 4882093,
+   "pts": 13.9,
+   "proj": 18.24,
    "injury": "ACTIVE"
   },
   {
@@ -114,13 +114,13 @@
   },
   {
    "slot": "Bench",
-   "name": "Malik Nabers",
-   "team": "NYG",
+   "name": "Mike Evans",
+   "team": "SF",
    "pos": "WR",
-   "espnId": 4595348,
-   "pts": 21.4,
-   "proj": 15.01,
-   "injury": "ACTIVE"
+   "espnId": 16737,
+   "pts": 15.6,
+   "proj": 12.41,
+   "injury": "QUESTIONABLE"
   },
   {
    "slot": "Bench",
@@ -183,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-22T21:55:06+00:00"
+ "updated": "2026-12-23T07:54:48+00:00"
 }
