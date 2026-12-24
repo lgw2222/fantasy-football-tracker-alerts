@@ -24,6 +24,16 @@
   },
   {
    "slot": "RB",
+   "name": "Omarion Hampton",
+   "team": "LAC",
+   "pos": "RB",
+   "espnId": 4685382,
+   "pts": 8.6,
+   "proj": 15.34,
+   "injury": "ACTIVE"
+  },
+  {
+   "slot": "RB",
    "name": "Blake Corum",
    "team": "LAR",
    "pos": "RB",
@@ -31,16 +41,6 @@
    "pts": 23.4,
    "proj": 16.36,
    "injury": "ACTIVE"
-  },
-  {
-   "slot": "RB",
-   "name": "Zach Charbonnet",
-   "team": "SEA",
-   "pos": "RB",
-   "espnId": 4426385,
-   "pts": 7.7,
-   "proj": 0.0,
-   "injury": "QUESTIONABLE"
   },
   {
    "slot": "WR",
@@ -54,22 +54,22 @@
   },
   {
    "slot": "WR",
-   "name": "Malik Nabers",
-   "team": "NYG",
-   "pos": "WR",
-   "espnId": 4595348,
-   "pts": 21.4,
-   "proj": 15.01,
-   "injury": "ACTIVE"
-  },
-  {
-   "slot": "FLEX",
    "name": "Tetairoa McMillan",
    "team": "CAR",
    "pos": "WR",
    "espnId": 4685472,
    "pts": 34.1,
    "proj": 13.66,
+   "injury": "ACTIVE"
+  },
+  {
+   "slot": "FLEX",
+   "name": "Malik Nabers",
+   "team": "NYG",
+   "pos": "WR",
+   "espnId": 4595348,
+   "pts": 21.4,
+   "proj": 15.01,
    "injury": "ACTIVE"
   },
   {
@@ -104,22 +104,22 @@
   },
   {
    "slot": "Bench",
-   "name": "Omarion Hampton",
-   "team": "LAC",
-   "pos": "RB",
-   "espnId": 4685382,
-   "pts": 8.6,
-   "proj": 15.34,
-   "injury": "ACTIVE"
-  },
-  {
-   "slot": "Bench",
    "name": "Mike Evans",
    "team": "SF",
    "pos": "WR",
    "espnId": 16737,
    "pts": 15.6,
    "proj": 12.41,
+   "injury": "QUESTIONABLE"
+  },
+  {
+   "slot": "Bench",
+   "name": "Zach Charbonnet",
+   "team": "SEA",
+   "pos": "RB",
+   "espnId": 4426385,
+   "pts": 7.7,
+   "proj": 0.0,
    "injury": "QUESTIONABLE"
   },
   {
@@ -183,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-24T00:50:18+00:00"
+ "updated": "2026-12-24T06:48:30+00:00"
 }
