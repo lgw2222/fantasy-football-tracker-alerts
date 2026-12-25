@@ -7,7 +7,7 @@
  },
  "matchup": {
   "me": 142.1,
-  "opp": 135.8,
+  "opp": 161.5,
   "meName": "Knee-ver Over the Hill",
   "oppName": "Free the  Tight Ends (PA KING)"
  },
@@ -24,13 +24,13 @@
   },
   {
    "slot": "RB",
-   "name": "Omarion Hampton",
-   "team": "LAC",
+   "name": "Bhayshul Tuten",
+   "team": "JAX",
    "pos": "RB",
-   "espnId": 4685382,
-   "pts": 8.6,
-   "proj": 15.35,
-   "injury": "ACTIVE"
+   "espnId": 4882093,
+   "pts": 13.9,
+   "proj": 18.24,
+   "injury": "QUESTIONABLE"
   },
   {
    "slot": "RB",
@@ -59,7 +59,17 @@
    "pos": "WR",
    "espnId": 4685472,
    "pts": 34.1,
-   "proj": 13.7,
+   "proj": 14.5,
+   "injury": "ACTIVE"
+  },
+  {
+   "slot": "FLEX",
+   "name": "Omarion Hampton",
+   "team": "LAC",
+   "pos": "RB",
+   "espnId": 4685382,
+   "pts": 8.6,
+   "proj": 15.35,
    "injury": "ACTIVE"
   },
   {
@@ -73,23 +83,13 @@
    "injury": "ACTIVE"
   },
   {
-   "slot": "FLEX",
-   "name": "Bhayshul Tuten",
-   "team": "JAX",
-   "pos": "RB",
-   "espnId": 4882093,
-   "pts": 13.9,
-   "proj": 18.24,
-   "injury": "QUESTIONABLE"
-  },
-  {
    "slot": "D/ST",
    "name": "Browns",
    "team": "CLE",
    "pos": "D/ST",
    "espnId": -16005,
    "pts": 5.0,
-   "proj": 6.9,
+   "proj": 6.88,
    "injury": "ACTIVE"
   },
   {
@@ -109,8 +109,8 @@
    "pos": "WR",
    "espnId": 16737,
    "pts": 15.6,
-   "proj": 12.41,
-   "injury": "QUESTIONABLE"
+   "proj": 0.0,
+   "injury": "OUT"
   },
   {
    "slot": "Bench",
@@ -170,7 +170,7 @@
    "espnId": 4682745,
    "pts": 3.6,
    "proj": 3.5,
-   "injury": "QUESTIONABLE"
+   "injury": "ACTIVE"
   },
   {
    "slot": "IR",
@@ -183,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-25T18:57:24+00:00"
+ "updated": "2026-12-25T23:15:35+00:00"
 }
