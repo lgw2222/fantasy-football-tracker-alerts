@@ -6,8 +6,8 @@
   "record": "11-3-0"
  },
  "matchup": {
-  "me": 184.8,
-  "opp": 181.6,
+  "me": 191.8,
+  "opp": 201.9,
   "meName": "Knee-ver Over the Hill",
   "oppName": "Free the  Tight Ends (PA KING)"
  },
@@ -18,8 +18,8 @@
    "team": "CIN",
    "pos": "QB",
    "espnId": 3915511,
-   "pts": 15.9,
-   "proj": 19.46,
+   "pts": 7.0,
+   "proj": 19.25,
    "injury": "ACTIVE"
   },
   {
@@ -59,7 +59,7 @@
    "pos": "WR",
    "espnId": 4685472,
    "pts": 34.1,
-   "proj": 14.5,
+   "proj": 14.54,
    "injury": "ACTIVE"
   },
   {
@@ -79,7 +79,7 @@
    "pos": "WR",
    "espnId": 4595348,
    "pts": 21.4,
-   "proj": 15.01,
+   "proj": 14.97,
    "injury": "ACTIVE"
   },
   {
@@ -183,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-26T09:40:54+00:00"
+ "updated": "2026-12-26T23:02:05+00:00"
 }
