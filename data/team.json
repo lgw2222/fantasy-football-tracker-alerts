@@ -6,7 +6,7 @@
   "record": "11-3-0"
  },
  "matchup": {
-  "me": 274.7,
+  "me": 276.6,
   "opp": 259.6,
   "meName": "Knee-ver Over the Hill",
   "oppName": "Free the  Tight Ends (PA KING)"
@@ -28,7 +28,7 @@
    "team": "JAX",
    "pos": "RB",
    "espnId": 4882093,
-   "pts": 9.6,
+   "pts": 11.5,
    "proj": 18.24,
    "injury": "ACTIVE"
   },
@@ -183,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-28T03:27:32+00:00"
+ "updated": "2026-12-28T12:02:54+00:00"
 }
