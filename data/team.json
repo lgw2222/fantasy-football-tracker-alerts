@@ -19,7 +19,7 @@
    "pos": "QB",
    "espnId": 3915511,
    "pts": 20.8,
-   "proj": 19.77,
+   "proj": 19.79,
    "injury": "ACTIVE"
   },
   {
@@ -29,18 +29,18 @@
    "pos": "RB",
    "espnId": 4882093,
    "pts": 11.5,
-   "proj": 12.83,
+   "proj": 12.84,
    "injury": "ACTIVE"
   },
   {
    "slot": "RB",
-   "name": "Blake Corum",
-   "team": "LAR",
+   "name": "Zach Charbonnet",
+   "team": "SEA",
    "pos": "RB",
-   "espnId": 4429096,
-   "pts": 15.5,
-   "proj": 18.09,
-   "injury": "ACTIVE"
+   "espnId": 4426385,
+   "pts": 0.0,
+   "proj": 16.26,
+   "injury": "QUESTIONABLE"
   },
   {
    "slot": "WR",
@@ -54,6 +54,16 @@
   },
   {
    "slot": "WR",
+   "name": "Malik Nabers",
+   "team": "NYG",
+   "pos": "WR",
+   "espnId": 4595348,
+   "pts": 6.6,
+   "proj": 15.92,
+   "injury": "ACTIVE"
+  },
+  {
+   "slot": "FLEX",
    "name": "Tetairoa McMillan",
    "team": "CAR",
    "pos": "WR",
@@ -64,22 +74,12 @@
   },
   {
    "slot": "FLEX",
-   "name": "Omarion Hampton",
-   "team": "LAC",
+   "name": "Blake Corum",
+   "team": "LAR",
    "pos": "RB",
-   "espnId": 4685382,
-   "pts": 10.8,
-   "proj": 11.4,
-   "injury": "ACTIVE"
-  },
-  {
-   "slot": "FLEX",
-   "name": "Malik Nabers",
-   "team": "NYG",
-   "pos": "WR",
-   "espnId": 4595348,
-   "pts": 6.6,
-   "proj": 16.26,
+   "espnId": 4429096,
+   "pts": 15.5,
+   "proj": 18.1,
    "injury": "ACTIVE"
   },
   {
@@ -104,13 +104,13 @@
   },
   {
    "slot": "Bench",
-   "name": "Zach Charbonnet",
-   "team": "SEA",
+   "name": "Omarion Hampton",
+   "team": "LAC",
    "pos": "RB",
-   "espnId": 4426385,
-   "pts": 0.0,
-   "proj": 16.25,
-   "injury": "QUESTIONABLE"
+   "espnId": 4685382,
+   "pts": 10.8,
+   "proj": 11.41,
+   "injury": "ACTIVE"
   },
   {
    "slot": "Bench",
@@ -139,7 +139,7 @@
    "pos": "WR",
    "espnId": 4699354,
    "pts": 9.0,
-   "proj": 11.28,
+   "proj": 11.32,
    "injury": "ACTIVE"
   },
   {
@@ -149,7 +149,7 @@
    "pos": "RB",
    "espnId": 4682745,
    "pts": 1.3,
-   "proj": 1.91,
+   "proj": 2.81,
    "injury": "ACTIVE"
   },
   {
@@ -169,7 +169,7 @@
    "pos": "WR",
    "espnId": 16737,
    "pts": 0.0,
-   "proj": 13.1,
+   "proj": 13.11,
    "injury": "QUESTIONABLE"
   },
   {
@@ -183,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-29T12:30:37+00:00"
+ "updated": "2026-12-29T20:17:49+00:00"
 }
