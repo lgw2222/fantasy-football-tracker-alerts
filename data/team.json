@@ -6,7 +6,7 @@
   "record": "11-3-0"
  },
  "matchup": {
-  "me": 276.6,
+  "me": 283.2,
   "opp": 259.6,
   "meName": "Knee-ver Over the Hill",
   "oppName": "Free the  Tight Ends (PA KING)"
@@ -78,7 +78,7 @@
    "team": "NYG",
    "pos": "WR",
    "espnId": 4595348,
-   "pts": 21.4,
+   "pts": 6.6,
    "proj": 14.97,
    "injury": "ACTIVE"
   },
@@ -183,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-28T12:02:54+00:00"
+ "updated": "2026-12-29T04:13:53+00:00"
 }
