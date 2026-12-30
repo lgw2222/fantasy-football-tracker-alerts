@@ -130,7 +130,7 @@
    "espnId": 4362619,
    "pts": 0.3,
    "proj": 1.43,
-   "injury": "ACTIVE"
+   "injury": "QUESTIONABLE"
   },
   {
    "slot": "Bench",
@@ -183,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-29T20:17:49+00:00"
+ "updated": "2026-12-30T01:21:20+00:00"
 }
