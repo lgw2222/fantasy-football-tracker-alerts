@@ -40,7 +40,7 @@
    "espnId": 4426385,
    "pts": 0.0,
    "proj": 16.26,
-   "injury": "QUESTIONABLE"
+   "injury": "ACTIVE"
   },
   {
    "slot": "WR",
@@ -120,7 +120,7 @@
    "espnId": 16737,
    "pts": 0.0,
    "proj": 13.24,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   {
    "slot": "Bench",
@@ -183,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2027-01-01T18:15:13+00:00"
+ "updated": "2027-01-01T23:39:12+00:00"
 }
